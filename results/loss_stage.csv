@@ -1,0 +1,5 @@
+group,change,total,no_lift,lift_no_hold,lift_hold_deep
+high,lost,353,146,190,17
+high,gain,256,117,124,15
+low,lost,348,178,153,17
+low,gain,261,140,106,15
