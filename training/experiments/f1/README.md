@@ -2,7 +2,7 @@
 
 Create separate runtime/dexfly/<run> and outputs/dexfly/<run> trees below a workspace. The recipes derive the workspace root from the runtime path. Stage 1 expects dexfly-code and Stage 2 expects dexfly-code-stage2 under that root. Use a symlink if both refer to one assembled checkout. Activate the Isaac Lab environment and place isaac_env.sh under runtime/dexfly/1226_grasp_smoke/. Set DEXFLY_ROOT to the appropriate checkout. Configure graphics drivers on the host.
 
-The public release stores evaluation filenames in eval_ids.json. Run the following from the reproduction repository and copy the generated list to each run that expects eval256.json. This assumes the original numbering of the prepared descriptors.
+The public release stores evaluation filenames in eval_ids.json. Run the following from the GraspSteady repository and copy the generated list to each run that expects eval256.json. This assumes the original numbering of the prepared descriptors.
 
     python scripts/eval_list.py /path/to/prepared_tasks/descriptors > eval256.json
 
